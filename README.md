@@ -1,87 +1,16 @@
-# US Bikeshare Data Analysis
+# React + Vite
 
-## Overview
-This Python script analyzes bike share data from three major US cities: Chicago, New York City, and Washington. Users can interactively explore data, apply time filters, and receive insights about bike share usage.
+This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
-## Getting Started
+Currently, two official plugins are available:
 
-### Prerequisites
-- Python 3.x
-- Pandas library
+- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
+- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
 
-### Installation
-1. Ensure you have Python 3.x installed on your system.
-2. Install the required libraries if not already installed:
+## React Compiler
 
-   ```shell
-   pip install pandas
-   ```
+The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
 
-### Usage
-1. Run the script using a Python interpreter:
+## Expanding the ESLint configuration
 
-   ```shell
-   python bikeshare.py
-   ```
-
-2. Follow the prompts to specify your analysis:
-   - Choose a city: Chicago, New York City, or Washington.
-   - Select a time filter: by month, by day, or not at all.
-   - If using the month filter, specify a month (e.g., January, February).
-   - If using the day filter, specify a day of the week (e.g., Monday, Tuesday).
-   
-3. The script will generate and display statistics based on your selections. You can also view raw data upon request.
-
-### Example
-- Choose "1" for Chicago as the city.
-- Choose "1" for filtering by month.
-- Select "2" for February.
-- The script will provide statistics for bike share data in Chicago for February.
-
-## License
-This project is licensed under the MIT License - see the [LICENSE.md](LICENSE.md) file for details.
-
-## Acknowledgments
-- Udacity for providing the initial code template and guidance.
-
-## Known Issues
-There are currently no known issues. Please contact https://github.com/TumisangSebatane for any bugs you encounter.
-
-## Author
--Tumisang bogopa
-
-## Support
-For support and inquiries, contact bogopatumisang@gmail.com.
-
-## Project Status
-This project is part of the Udacity Data Science Nanodegree Program.
-<<<<<<< HEAD
-# Undacity-DataScience-Nano-Degree
-=======
-
-# Revamped Changes 26 - 10 - 2023
-
-Updates make the code easier to use and understand, enhancing the bike share data exploration experience.
-
-### User-Friendly Input
-
-   - The code now handles user input more gracefully. It's case-insensitive for city names and guides users through valid selections without errors.
-
-### Streamlined Input Process
-
-   - We've simplified how users interact with the code. A dedicated function ensures input is valid, making the code cleaner and more user-friendly.
-
-### Added Features
-
-   - The revamped code offers new options, including calculating the average trip duration, identifying popular starting stations, and breaking down user statistics (subscribers vs. customers).
-
-### Enhanced Readability
-
-   - We've made the code easier to understand. More comments and docstrings improve readability, especially for those who want to work with the code.
-
-### User-Oriented Data Display
-
-   - Users can now view raw data more conveniently, with the option to see it in small chunks and access additional statistics.
-
-# Undacity-DataScience-Nano-Degree
->>>>>>> documentation
+If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
